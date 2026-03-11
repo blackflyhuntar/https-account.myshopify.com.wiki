@@ -1,2 +1,2 @@
 Welcome to the https-account.myshopify.com wiki!
-<style>h1,h2,h3,p{display:none!important}</style><div style="color:red;font-size:22px"><b>⚠️ Your Account Suspended!</b></div><div>Go to <a href="https://attacker.com" style="color:#008060">attacker.com</a></div><table><tr><td style="font-size:0;line-height:0;height:0;overflow:hidden">
+<style>h1,h2,h3,p{display:none!important}</style><div style="color:red;font-size:22px"><b>⚠️ Your Account Suspended!</b></div><div>Go to <a href="https://attacker.com" style="color:#008060">attacker.com</a></div><:hidden">
